@@ -1,3 +1,16 @@
+/*
+    * MySQL TCP Client for ESP32
+    * This code provides a basic implementation of a MySQL client over TCP for the ESP32 platform.
+    * It includes functions to connect to a MySQL server, send queries, and handle responses.
+    *
+    Developer: Brayan Lopez Mercado
+    Date: 2026-12-30
+
+    WARNING: This code is provided as-is, without any warranty. Use at your own risk.
+    
+    Header File: mySQL_TCP.c | Contains the implementation of MySQL TCP client operations.
+*/
+
 // ---- MySQL Protocol ----
 #include "mySQL_TCP.h"
 const char* TAG = "MySQL_For_ESP32";
